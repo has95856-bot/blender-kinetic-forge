@@ -1,0 +1,6 @@
+renders/frames/
+renders/*.png
+renders/*.jpg
+renders/kinetic_forge_final.mp4
+__pycache__/
+.DS_Store
